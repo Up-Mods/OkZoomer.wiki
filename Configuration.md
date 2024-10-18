@@ -113,3 +113,49 @@ These are the number of steps you can scroll in between the default zoom divisor
 ### Cinematic Multiplier
 
 This is the multiplier used for the Multiplied Cinematic Camera.
+
+## Transition Values
+
+### Smooth Transition Factor
+
+The factor used for smooth zoom transitions.
+
+A lower value means a smoother transition, a higher value means a faster one.
+
+### Minimum and Maximum Linear Step
+
+The minimum and maximum value which the linear zoom transition can reach.
+
+## Tweaks
+
+### Unbind Conflicting Key
+
+Unbinds the "Save Toolbar Activator" key bind if there's a conflict with the zoom key.
+
+This will be done automatically on initial configuration but it won't be done again unless manually prompted.
+
+### Hide Crosshair
+
+Hides the crosshair while zooming.
+
+If disabled, the crosshair will always be persistent regardless of "Persistent Interface" being enabled or not.
+
+### Reset Zoom with Mouse
+
+Allows resetting the zoom with the middle mouse button.
+
+This option is relevant with zoom scrolling enabled.
+
+### Forget Zoom Divisor
+
+Forget the current zoom divisor once zooming is finished.
+
+### Use Spyglass Sounds
+
+Uses spyglass sounds on zooming in and out.
+
+### Print owo on Start
+
+Prints a random owo in the console when the game starts.
+
+As tradition goes, if you use an in-development version of Ok Zoomer, this option will be enabled by default. It's how life works!
