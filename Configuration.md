@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 
 This mod can be configured through two ways:
 - Through the `/ok_zoomer` client command
@@ -95,3 +95,21 @@ There are four different options:
 - **Both** will turn zooming into a complete replacement of spyglass zoom.
 
 This feature is purely client-only as of recent versions. The item needed in order to zoom can be determined by the `ok_zoomer:zoom_dependencies` item tag.
+
+## Zoom Values
+
+### Zoom Divisor
+
+The divisor used to apply zoom to the FOV. A higher value will result into a deeper zoom.
+
+### Minimum and Maximum Zoom Divisor
+
+These zoom divisors are used as limits to how near or how far you can scroll using zoom scrolling.
+
+### Lower and Upper Scroll Steps
+
+These are the number of steps you can scroll in between the default zoom divisor and either the minimum zoom divisor (lower) or the maximum zoom divisor (upper).
+
+### Cinematic Multiplier
+
+This is the multiplier used for the Multiplied Cinematic Camera.
