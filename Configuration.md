@@ -146,6 +146,12 @@ Allows resetting the zoom with the middle mouse button.
 
 This option is relevant with zoom scrolling enabled.
 
+### Smart Occlusion
+
+This tweak improves performance while zoomed in by making the game avoid rendering unnecessary parts of the world that cannot be seen while zooming.
+
+Although this tweak may improve the graphics performance by a massive amount, this tweak requires [Sodium](https://modrinth.com/mod/sodium) to be installed. If Sodium isn't installed, the game may struggle to process through a large amount of terrain and that terrain will flash as a result. If you experience flashes on zooming out and Sodium cannot be installed, disable this tweak until you're able to install it.
+
 ### Forget Zoom Divisor
 
 Forget the current zoom divisor once zooming is finished.
