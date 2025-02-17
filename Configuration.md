@@ -57,9 +57,15 @@ Note that the **Persistent** option needs extra configuration for optimal usage.
 
 ### Zoom Scrolling
 
-Allows to increase or decrease the zoom by scrolling with the mouse wheel. It's so simple I typed the mod's description again!
+Allows to increase or decrease the zoom by scrolling with the mouse wheel. It's so simple I typed the mod-provided description again!
 
 Specific details about it can be configured at the Zoom Values section.
+
+### Scrolling Mode
+
+Determines whenever zoom scrolling should be exponential or should use the legacy zoom steps.
+
+Due to exponential zoom scrolling currently being trickier to configure than the old way, "Legacy" is currently available as an option.
 
 ### Persistent Interface
 
@@ -98,6 +104,38 @@ This feature is purely client-only as of recent versions. The item needed in ord
 
 ## Zoom Values
 
+### Scroll Base
+
+Determines the number to be used on the exponential curve.
+
+Let's say Scroll Base is set to 2 and Scroll Resolution is set to 1. This means:
+- Scroll Step 0 will result into 1x zoom (a.k.a. no zoom).
+- Scroll Step 1 will result into 2x zoom.
+- Scroll Step 2 will result into 4x zoom.
+- Scroll Step 3 will result into 8x zoom.
+
+And so on.
+
+If unsure, keep the value as 2.
+
+### Scroll Resolution
+
+Determines the resolution of zoom scrolling. This will effectively multiply the amount of scroll steps.
+
+### Default Scroll Step
+
+The default scroll step to use while zooming in.
+
+### Scroll Step Limit
+
+The maximum amount of scroll steps that the zoom may reach.
+
+### Cinematic Multiplier
+
+This is the multiplier used by the Multiplied Cinematic Camera.
+
+## Legacy Scroll Values
+
 ### Zoom Divisor
 
 The divisor used to apply zoom to the FOV. A higher value will result into a deeper zoom.
@@ -110,10 +148,6 @@ These zoom divisors are used as limits to how near or how far you can scroll usi
 
 These are the number of steps you can scroll in between the default zoom divisor and either the minimum zoom divisor (lower) or the maximum zoom divisor (upper).
 
-### Cinematic Multiplier
-
-This is the multiplier used for the Multiplied Cinematic Camera.
-
 ## Transition Values
 
 ### Smooth Transition Factor
@@ -122,9 +156,9 @@ The factor used for smooth zoom transitions.
 
 A lower value means a smoother transition, a higher value means a faster one.
 
-### Minimum and Maximum Linear Step
+### Linear Step
 
-The minimum and maximum value which the linear zoom transition can reach.
+The value which the linear zoom transition can reach.
 
 ## Tweaks
 
@@ -159,6 +193,10 @@ Forget the current zoom divisor once zooming is finished.
 ### Use Spyglass Sounds
 
 Uses spyglass sounds on zooming in and out.
+
+### Debug Scrolling
+
+Displays debug information for exponential zoom scrolling. Currently it may help with configuring the zoom scrolling.
 
 ### Print owo on Start
 
