@@ -1,8 +1,9 @@
 ## Configuration
 
 This mod can be configured through two ways:
-- Through the `/ok_zoomer` client command
+- Through the cog button in the Zoom key bind entry, in the Key Binds screen
 - Through Mod Menu, on Ok Zoomer's entry
+- Through the `/ok_zoomer` client command
 
 It is separated in many categories, as it follows:
 
