@@ -191,9 +191,9 @@ This tweak requires [Sodium](https://modrinth.com/mod/sodium) to be installed, s
 
 Forget the current zoom divisor once zooming is finished.
 
-### Use Spyglass Sounds
+### Spyglass Sounds
 
-Uses spyglass sounds on zooming in and out.
+Adds the spyglass's sounds effects on zooming in and out.
 
 ### Debug Scrolling
 
