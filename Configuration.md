@@ -58,9 +58,9 @@ Note that the **Persistent** option needs extra configuration for optimal usage.
 
 ### Zoom Scrolling
 
-Allows to increase or decrease the zoom by scrolling with the mouse wheel. It's so simple I typed the mod-provided description again!
+Allows to increase or decrease the zoom by scrolling with the mouse wheel.
 
-Specific details about it can be configured at the Zoom Values section.
+Specific details can be configured at the Zoom Values section.
 
 ### Scrolling Mode
 
@@ -101,7 +101,7 @@ There are four different options:
 - **Replace Zoom** will replace the zoom but won't require a spyglass in order to work.
 - **Both** will turn zooming into a complete replacement of spyglass zoom.
 
-This feature is purely client-only as of recent versions. The item needed in order to zoom can be determined by the `ok_zoomer:zoom_dependencies` item tag.
+This feature is purely client-only as of 1.20.1. The item needed in order to zoom can be determined by the `ok_zoomer:zoom_dependencies` item tag.
 
 ## Zoom Values
 
@@ -187,6 +187,14 @@ This tweak improves performance while zoomed in by making the game avoid renderi
 
 This tweak requires [Sodium](https://modrinth.com/mod/sodium) to be installed, since Smart Occlusion needs Sodium's optimizations and rendering changes in order to work flawlessly and without issues. If Sodium is not installed, this tweak will do nothing.
 
+### See Distant Entities
+
+This tweak allows for seeing mobs and block entities (such as chests, barrels, command blocks, etc.) from a greater distance than the one defined on the game's "Entity Distance" option while zooming.
+
+There are three options: Safe, On and Off. By default, this tweak is set to "Safe", making it so it is enabled only if [Sodium](https://modrinth.com/mod/sodium) is installed. This can be overridden with the "On" and "Off" values.
+
+In order to offset the potential minor hit on performance, it is recommended that "Smart Occlusion" is enabled alongside this feature. 
+
 ### Forget Zoom Divisor
 
 Forget the current zoom divisor once zooming is finished.
@@ -194,6 +202,10 @@ Forget the current zoom divisor once zooming is finished.
 ### Spyglass Sounds
 
 Adds the spyglass's sounds effects on zooming in and out.
+
+### Scroll Sounds
+
+Adds sound effects on zoom scrolling. 
 
 ### Debug Scrolling
 
@@ -203,4 +215,4 @@ Displays debug information for exponential zoom scrolling. Currently it may help
 
 Prints a random owo in the console when the game starts.
 
-As tradition goes, if you use an in-development version of Ok Zoomer, this option will be enabled by default. It's how life works!
+As tradition goes, if you use a beta version of Ok Zoomer, this option will be enabled by default. It's how life works!
