@@ -1,7 +1,7 @@
 ## Configuration
 
 This mod can be configured through three ways:
-- Through the cog button in the Zoom key bind entry, in the Key Binds screen (1.21.4+)
+- Through Video Settings if [Sodium](https://modrinth.com/mod/sodium) is installed
 - Through Mod Menu, on Ok Zoomer's entry
 - Through the `/ok_zoomer` client command
 
@@ -61,12 +61,6 @@ Note that the **Persistent** option needs extra configuration for optimal usage.
 Allows to increase or decrease the zoom by scrolling with the mouse wheel.
 
 Specific details can be configured at the Zoom Values section.
-
-### Scrolling Mode
-
-Determines whenever zoom scrolling should be exponential or should use the legacy zoom steps.
-
-Due to exponential zoom scrolling currently being trickier to configure than the old way, "Legacy" is currently available as an option.
 
 ### Persistent Interface
 
@@ -135,32 +129,6 @@ The maximum amount of scroll steps that the zoom may reach.
 
 This is the multiplier used by the Multiplied Cinematic Camera.
 
-## Legacy Scroll Values
-
-### Zoom Divisor
-
-The divisor used to apply zoom to the FOV. A higher value will result into a deeper zoom.
-
-### Minimum and Maximum Zoom Divisor
-
-These zoom divisors are used as limits to how near or how far you can scroll using zoom scrolling.
-
-### Lower and Upper Scroll Steps
-
-These are the number of steps you can scroll in between the default zoom divisor and either the minimum zoom divisor (lower) or the maximum zoom divisor (upper).
-
-## Transition Values
-
-### Smooth Transition Factor
-
-The factor used for smooth zoom transitions.
-
-A lower value means a smoother transition, a higher value means a faster one.
-
-### Linear Step
-
-The value which the linear zoom transition can reach.
-
 ## Tweaks
 
 ### Unbind Conflicting Key
@@ -185,13 +153,9 @@ This option is relevant with zoom scrolling enabled.
 
 This tweak improves performance while zoomed in by making the game avoid rendering unnecessary parts of the world that cannot be seen while zooming.
 
-This tweak requires [Sodium](https://modrinth.com/mod/sodium) to be installed, since Smart Occlusion needs Sodium's optimizations and rendering changes in order to work flawlessly and without issues. If Sodium is not installed, this tweak will do nothing.
-
 ### See Distant Entities
 
 This tweak allows for seeing mobs and block entities (such as chests, barrels, command blocks, etc.) from a greater distance than the one defined on the game's "Entity Distance" option while zooming.
-
-There are three options: Safe, On and Off. By default, this tweak is set to "Safe", making it so it is enabled only if [Sodium](https://modrinth.com/mod/sodium) is installed. This can be overridden with the "On" and "Off" values.
 
 In order to offset the potential minor hit on performance, it is recommended that "Smart Occlusion" is enabled alongside this feature. 
 
