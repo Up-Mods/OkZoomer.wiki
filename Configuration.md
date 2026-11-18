@@ -1,3 +1,5 @@
+Currently, this wiki page covers the state of Ok Zoomer's settings as of The Rebirth Update: Part 1. Further work is needed to cover Part 2's zoom transition overhaul.
+
 ## Configuration
 
 This mod can be configured through three ways:
